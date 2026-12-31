@@ -122,6 +122,13 @@
           "from": "2026-12-17T10:00:00Z",
           "until": "2026-12-18T12:00:00Z"
         }
+      ],
+      "gemini-helium-tiered": [
+        {
+          "detail": "ambiguous_effective_time",
+          "from": "2026-12-17T10:00:00Z",
+          "until": "2026-12-18T12:00:00Z"
+        }
       ]
     },
     "effortSuffixes": [
@@ -358,11 +365,20 @@
           "tierThreshold": null,
           "until": null
         }
+      ],
+      "gemini-helium-tiered": [
+        {
+          "from": "2026-12-18T12:00:00Z",
+          "redirect": "gemini-helium",
+          "source": "Antigravity wire response-model ID for tiered Gemini Helium (observed 2026-12-31 as gemini-helium-tiered-xhigh); routes to gemini-helium",
+          "until": null
+        }
       ]
     },
     "verifiedRelationModels": [
       "gemini-helium",
       "gemini-4-helium",
+      "gemini-helium-tiered",
       "gemini-4-hydrogen",
       "gemini-4-hydrogen-tiered",
       "gemini-4-neon",
@@ -1172,7 +1188,7 @@
   },
   "minCctallyVersion": "1.128.3",
   "revision": {
-    "antigravity": "2026-12-30",
+    "antigravity": "2026-12-31",
     "claudeCodex": "2026-12-29"
   }
 }
